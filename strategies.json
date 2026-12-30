@@ -1,3 +1,40 @@
 {
-  "strategies": []
+  "strategies": [
+    {
+      "title": "TEST TEST TEST TEST TEST 2",
+      "author": "darksen",
+      "desc": "asdkhasdkjaskjdhaksjdhkasdhkasdhkasdhkhasdkjhasdashd",
+      "income": "up to 9,999 coins per hour",
+      "time": "6-7 minutes",
+      "bestModifiers": "Flying Enemies, Hidden Enemies, Exploding Enemies, Inflation",
+      "MaxTimescale": "2x",
+      "map": "Dead Ahead",
+      "difficulty": "Molten",
+      "requiredTowers": "Operator, Minigunner, Military Base",
+      "autoChain": "OFF",
+      "autoSkip": "OFF",
+      "id": "1587906339345272832",
+      "filename": "test2.strat",
+      "reactions": 2,
+      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587906339345272832.strat"
+    },
+    {
+      "title": "Untitled Strategy",
+      "author": "Unknown",
+      "desc": "",
+      "income": "",
+      "time": "",
+      "bestModifiers": "",
+      "MaxTimescale": "1x",
+      "map": "Dead Ahead",
+      "difficulty": "Molten",
+      "requiredTowers": "Operator, ShotGunner, Commander, DJ, Juggernaut",
+      "autoChain": "ON",
+      "autoSkip": "ON",
+      "id": "1587906758238535852",
+      "filename": "VIPCheeze3.2.strat",
+      "reactions": 1,
+      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587906758238535852.strat"
+    }
+  ]
 }
