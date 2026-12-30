@@ -1,3 +1,22 @@
 {
-  "strategies": []
+  "strategies": [
+    {
+      "title": "TEST TEST TEST TEST TEST",
+      "author": "DARKSEN",
+      "desc": "asdkhasdkjaskjdhaksjdhkasdhkasdhkasdhkhasdkjhasdashd",
+      "income": "up to 99,999 coins per hour",
+      "time": "6-7 minutes",
+      "bestModifiers": "Flying Enemies, Hidden Enemies, Exploding Enemies, Inflation",
+      "MaxTimescale": "2x",
+      "map": "Dead Ahead",
+      "difficulty": "Voidcore",
+      "requiredTowers": "Operator, Minigunner, Military Base",
+      "autoChain": "OFF",
+      "autoSkip": "OFF",
+      "id": "1587839451529478275",
+      "filename": "test.strat",
+      "reactions": 1,
+      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587839451529478275.strat"
+    }
+  ]
 }

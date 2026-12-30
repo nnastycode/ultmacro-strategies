@@ -1,0 +1,23 @@
+[Info]
+title=TEST TEST TEST TEST TEST 
+author=DARKSEN
+desc=asdkhasdkjaskjdhaksjdhkasdhkasdhkasdhkhasdkjhasdashd
+income=up to 99,999 coins per hour
+time=6-7 minutes
+bestModifiers=Flying Enemies, Hidden Enemies, Exploding Enemies, Inflation
+MaxTimescale=2x
+
+[Settings]
+map=Dead Ahead
+difficulty=Voidcore
+requiredTowers=Operator, Minigunner, Military Base
+modifiers=
+chainInterval=10
+caravanInterval=20
+autoChain=OFF
+autoCaravan=OFF
+autoDropTheBeat=OFF
+autoSkip=OFF
+moveEnabled=1
+moveDirection=W
+moveDuration=950
