@@ -1,0 +1,103 @@
+[Settings]
+map=Wretched Front
+difficulty=Hardcore
+requiredTowers=Farm, Crook Boss, Boomerang, Free Slot1, Free Slot2
+modifiers=
+autoChain=OFF
+autoCaravan=OFF
+autoDropTheBeat=OFF
+autoSkip=ON
+abilitySpam=OFF
+moveEnabled=1
+moveDirection=S
+moveDuration=2835
+
+[DO NOT EDIT]
+width=1920
+height=1009
+
+[Steps]
+SpawnTower(578, 688, 1, Farm1)
+SpawnTower(563, 624, 1, Farm2)
+SpawnTower(596, 559, 1, Farm3)
+UpgradeTower(Farm1)
+UpgradeTower(Farm2)
+UpgradeTower(Farm3)
+UpgradeTower(Farm1)
+UpgradeTower(Farm2)
+SpawnTower(1106, 782, 3, Boomerang1)
+UpgradeTower(Farm3)
+UpgradeTower(Boomerang1)
+SpawnTower(659, 537, 1, Farm4)
+UpgradeTower(Farm4)
+UpgradeTower(Farm4)
+UpgradeTower(Boomerang1)
+SpawnTower(696, 478, 1, Farm5)
+UpgradeTower(Farm5)
+UpgradeTower(Farm5)
+UpgradeTower(Farm1)
+UpgradeTower(Farm2)
+UpgradeTower(Boomerang1)
+UpgradeTower(Farm3)
+UpgradeTower(Farm4)
+UpgradeTower(Farm5)
+SpawnTower(1105, 897, 2, Crook Boss1)
+UpgradeTower(Crook Boss1)
+UpgradeTower(Crook Boss1)
+SpawnTower(633, 482, 1, Farm6)
+UpgradeTower(Farm6)
+UpgradeTower(Farm6)
+UpgradeTower(Farm6)
+SpawnTower(659, 425, 1, Farm7)
+UpgradeTower(Farm7)
+UpgradeTower(Farm7)
+UpgradeTower(Farm7)
+SpawnTower(566, 500, 1, Farm8)
+UpgradeTower(Farm8)
+UpgradeTower(Farm8)
+UpgradeTower(Farm8)
+SpawnTower(592, 440, 1, Farm9)
+UpgradeTower(Farm9)
+UpgradeTower(Farm9)
+UpgradeTower(Farm9)
+SpawnTower(615, 374, 1, Farm10)
+UpgradeTower(Farm10)
+UpgradeTower(Farm10)
+UpgradeTower(Farm10)
+SpawnTower(1045, 895, 2, Crook Boss2)
+UpgradeTower(Crook Boss2)
+UpgradeTower(Crook Boss2)
+SpawnTower(1164, 782, 3, Boomerang2)
+UpgradeTower(Boomerang2)
+UpgradeTower(Boomerang2)
+UpgradeTower(Boomerang2)
+SpawnTower(1049, 782, 2, Crook Boss3)
+UpgradeTower(Crook Boss3)
+UpgradeTower(Crook Boss3)
+SpawnTower(991, 782, 2, Crook Boss4)
+UpgradeTower(Crook Boss4)
+UpgradeTower(Crook Boss4)
+SpawnTower(984, 895, 2, Crook Boss5)
+UpgradeTower(Crook Boss5)
+UpgradeTower(Crook Boss5)
+SpawnTower(1134, 726, 3, Boomerang3)
+UpgradeTower(Boomerang3)
+UpgradeTower(Boomerang3)
+UpgradeTower(Boomerang3)
+SpawnTower(1074, 723, 3, Boomerang4)
+UpgradeTower(Boomerang4)
+UpgradeTower(Boomerang4)
+UpgradeTower(Boomerang4)
+SpawnTower(1104, 670, 3, Boomerang5)
+UpgradeTower(Boomerang5)
+UpgradeTower(Boomerang5)
+UpgradeTower(Boomerang5)
+UpgradeTower(Crook Boss1)
+UpgradeTower(Crook Boss2)
+UpgradeTower(Crook Boss5)
+UpgradeTower(Boomerang1)
+UpgradeTower(Boomerang2)
+UpgradeTower(Boomerang3)
+UpgradeTower(Boomerang4)
+SpawnTower(943, 141, 4, Free Slot1)
+SpawnTower(1113, 209, 5, Free Slot2)

@@ -1,0 +1,47 @@
+[Settings]
+map=Dead Ahead
+difficulty=Easy
+requiredTowers=Assassin, Warden
+modifiers=
+autoChain=OFF
+autoCaravan=OFF
+autoDropTheBeat=OFF
+autoSkip=OFF
+abilitySpam=OFF
+moveEnabled=1
+moveDirection=W
+moveDuration=1600
+
+[DO NOT EDIT]
+width=1920
+height=1027
+
+[Steps]
+SpawnTower(913, 586, 1, Assassin1)
+SpawnTower(1007, 588, 1, Assassin2)
+SpawnTower(1004, 625, 1, Assassin3)
+SpawnTower(910, 626, 1, Assassin4)
+UpgradeTower(Assassin1)
+UpgradeTower(Assassin2)
+UpgradeTower(Assassin4)
+UpgradeTower(Assassin3)
+UpgradeTower(Assassin3)
+UpgradeTower(Assassin2)
+UpgradeTower(Assassin1)
+UpgradeTower(Assassin4)
+SpawnTower(1038, 614, 2, Warden1)
+SpawnTower(878, 613, 2, Warden2)
+UpgradeTower(Warden2)
+UpgradeTower(Warden1)
+UpgradeTower(Warden1)
+UpgradeTower(Warden2)
+UpgradeTower(Warden2)
+UpgradeTower(Warden1)
+UpgradeTower(Warden1)
+UpgradeTower(Warden2)
+UpgradeTower(Assassin1)
+UpgradeTower(Assassin4)
+UpgradeTower(Assassin2)
+UpgradeTower(Assassin3)
+UpgradeTower(Assassin3)
+UpgradeTower(Assassin4)

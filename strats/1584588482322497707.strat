@@ -1,13 +1,13 @@
 [Settings]
 map=Dead Ahead
 difficulty=Molten
-requiredTowers=Operator, ShotGunner, Commander, DJ, Juggernaut
-modifiers=Exp, Hid, Gla, Com, Fly
+requiredTowers=Operator, Shotgunner, Commander, DJ, Star Cannon
+modifiers=Fly, Exp, Hid, Gla, Com, Lim
 autoChain=ON
 autoCaravan=OFF
 autoDropTheBeat=ON
 autoSkip=ON
-abilitySpam=ON
+abilitySpam=OFF
 moveEnabled=0
 moveDirection=W
 moveDuration=1000
@@ -121,6 +121,7 @@ UpgradeTower(DJ)
 UpgradeTower(DJ)
 UpgradeTower(DJ)
 SetDJTrack("Red")
+UpgradeTower(Commander1)
 UpgradeTower(Operator11)
 UpgradeTower(Operator9)
 UpgradeTower(Operator10)
@@ -140,7 +141,7 @@ UpgradeTower(Operator3)
 UpgradeTower(Operator4)
 UpgradeTower(Commander1)
 UpgradeTower(Commander1)
-UpgradeTower(Commander1)
+SetDJTrack("Red")
 SpawnTower(921, 311, 2, Shotgunner1)
 UpgradeTower(Shotgunner1)
 UpgradeTower(Shotgunner1)
@@ -187,44 +188,14 @@ UpgradeTower(Shotgunner9)
 UpgradeTower(Shotgunner9)
 UpgradeTower(Shotgunner9)
 SetDJTrack("Red")
-SpawnTower(1118, 502, 5, Juggernaut1)
-UpgradeTower(Juggernaut1, false, 5, 1, 3)
-AutoCaravan=OFF
-AutoChain=OFF
-AutoDJ=OFF
+SpawnTower(849, 591, 5, Star Cannon)
+ChangeTargets(Star Cannon, Strongest)
+UpgradeTower(Star Cannon)
+UpgradeTower(Star Cannon)
+UpgradeTower(Star Cannon)
 ToggleAutoskip()
-Sleep(1500)
-Click(1728, 892)
-Sleep(500)
-Click(1884, 28)
-Sleep(500)
-Click(1377, 375)
-Sleep(500)
-Click(1401, 281)
-Sleep(500)
-Click(1728, 892)
-Sleep(500)
-Click(1728, 892)
-AutoChain=ON
-AutoDJ=ON
-UpgradeTower(Juggernaut1, false, 2, 1, 3)
-AutoCaravan=OFF
-AutoChain=OFF
-AutoDJ=OFF
-Sleep(5000)
-Sleep(500)
-Click(1728, 892)
-Sleep(500)
-Click(1884, 28)
-Sleep(500)
-Click(1377, 375)
-Sleep(500)
-Click(1401, 281)
-Sleep(500)
-Click(1728, 892)
-Sleep(500)
-Click(1728, 892)
+UpgradeTower(Star Cannon)
 Sleep(1000)
 AutoChain=OFF
-AutoDJ=OFF
-
+Sleep(1000)
+100%StarCannon()
