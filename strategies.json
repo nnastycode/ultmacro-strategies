@@ -13,7 +13,7 @@
       "requiredTowers": "Electroshocker, Crook Boss, Farm, Kingpin",
       "id": "1573688367793709198",
       "filename": "Jems.strat",
-      "reactions": 97,
+      "reactions": 99,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1573688367793709198.strat"
     },
     {
@@ -145,6 +145,22 @@
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1582654040053911703.strat"
     },
     {
+      "title": "GEM & EXP GRIND with Boomerang [2 FREE SLOTS]",
+      "author": "IIMIN",
+      "desc": "",
+      "income": "",
+      "time": "",
+      "bestModifiers": "",
+      "MaxTimescale": "2x",
+      "map": "Wretched Front",
+      "difficulty": "Hardcore",
+      "requiredTowers": "Farm, Crook Boss, Boomerang, Free Slot1, Free Slot2",
+      "id": "1588090374230900766",
+      "filename": "Boomerang.strat",
+      "reactions": 4,
+      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1588090374230900766.strat"
+    },
+    {
       "title": "Pirate token (NST, Xp grind, Battlepass grind, etc)",
       "author": "fork",
       "desc": "",
@@ -159,22 +175,6 @@
       "filename": "PTFix1.strat",
       "reactions": 4,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587252042794278965.strat"
-    },
-    {
-      "title": "GEM & EXP GRIND with Boomerang [2 FREE SLOTS]",
-      "author": "IIMIN",
-      "desc": "",
-      "income": "",
-      "time": "",
-      "bestModifiers": "",
-      "MaxTimescale": "2x",
-      "map": "Wretched Front",
-      "difficulty": "Hardcore",
-      "requiredTowers": "Farm, Crook Boss, Boomerang, Free Slot1, Free Slot2",
-      "id": "1588090374230900766",
-      "filename": "Boomerang.strat",
-      "reactions": 3,
-      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1588090374230900766.strat"
     },
     {
       "title": "True NST coin farm",
