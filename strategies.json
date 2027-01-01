@@ -13,7 +13,7 @@
       "requiredTowers": "Electroshocker, Crook Boss, Farm, Kingpin",
       "id": "1573688367793709198",
       "filename": "Jems.strat",
-      "reactions": 100,
+      "reactions": 101,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1573688367793709198.strat"
     },
     {
@@ -45,7 +45,7 @@
       "requiredTowers": "Operator, Shotgunner, Commander, DJ, Star Cannon",
       "id": "1584588482322497707",
       "filename": "StarElliot1.1.strat",
-      "reactions": 20,
+      "reactions": 21,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1584588482322497707.strat"
     },
     {
@@ -93,7 +93,7 @@
       "requiredTowers": "G Soldier, Military Base",
       "id": "1575600066830270544",
       "filename": "Gsoldier_REWORKED_Military_base_exp.strat",
-      "reactions": 12,
+      "reactions": 13,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1575600066830270544.strat"
     },
     {
@@ -129,6 +129,22 @@
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587240535389904956.strat"
     },
     {
+      "title": "Pirate token (NST, Xp grind, Battlepass grind, etc)",
+      "author": "fork",
+      "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
+      "income": "",
+      "time": "",
+      "bestModifiers": "",
+      "MaxTimescale": "2x",
+      "map": "Mason Arch",
+      "difficulty": "Casual",
+      "requiredTowers": "Pyromancer, Assassin, Soldier, Military Base, Enforcer",
+      "id": "1587252042794278965",
+      "filename": "PTFix1.strat",
+      "reactions": 6,
+      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587252042794278965.strat"
+    },
+    {
       "title": "FlyingCircusMolten",
       "author": "IIMIN",
       "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
@@ -145,22 +161,6 @@
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1582654040053911703.strat"
     },
     {
-      "title": "Pirate token (NST, Xp grind, Battlepass grind, etc)",
-      "author": "fork",
-      "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
-      "income": "",
-      "time": "",
-      "bestModifiers": "",
-      "MaxTimescale": "2x",
-      "map": "Mason Arch",
-      "difficulty": "Casual",
-      "requiredTowers": "Pyromancer, Assassin, Soldier, Military Base, Enforcer",
-      "id": "1587252042794278965",
-      "filename": "PTFix1.strat",
-      "reactions": 4,
-      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587252042794278965.strat"
-    },
-    {
       "title": "GEM & EXP GRIND with Boomerang [2 FREE SLOTS]",
       "author": "IIMIN",
       "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
@@ -173,7 +173,7 @@
       "requiredTowers": "Farm, Crook Boss, Boomerang, Free Slot1, Free Slot2",
       "id": "1588090374230900766",
       "filename": "Boomerang.strat",
-      "reactions": 3,
+      "reactions": 4,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1588090374230900766.strat"
     },
     {
