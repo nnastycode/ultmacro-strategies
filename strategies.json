@@ -113,6 +113,22 @@
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1558254650602553344.strat"
     },
     {
+      "title": "Pirate token (NST, Xp grind, Battlepass grind, etc)",
+      "author": "fork",
+      "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
+      "income": "",
+      "time": "",
+      "bestModifiers": "",
+      "MaxTimescale": "2x",
+      "map": "Mason Arch",
+      "difficulty": "Casual",
+      "requiredTowers": "Pyromancer, Assassin, Soldier, Military Base, Enforcer",
+      "id": "1587252042794278965",
+      "filename": "PTFix1.strat",
+      "reactions": 7,
+      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587252042794278965.strat"
+    },
+    {
       "title": "[EST] Fallenclysm 16550Coins/hr",
       "author": "IIMIN",
       "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
@@ -127,22 +143,6 @@
       "filename": "HighST_Fallenclysm.strat",
       "reactions": 7,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587240535389904956.strat"
-    },
-    {
-      "title": "Pirate token (NST, Xp grind, Battlepass grind, etc)",
-      "author": "fork",
-      "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
-      "income": "",
-      "time": "",
-      "bestModifiers": "",
-      "MaxTimescale": "2x",
-      "map": "Mason Arch",
-      "difficulty": "Casual",
-      "requiredTowers": "Pyromancer, Assassin, Soldier, Military Base, Enforcer",
-      "id": "1587252042794278965",
-      "filename": "PTFix1.strat",
-      "reactions": 6,
-      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1587252042794278965.strat"
     },
     {
       "title": "FlyingCircusMolten",
