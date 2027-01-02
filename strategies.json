@@ -49,6 +49,22 @@
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1584588482322497707.strat"
     },
     {
+      "title": "Win&Loss Farming Battlepass (and premium token)",
+      "author": "IIMIN",
+      "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
+      "income": "",
+      "time": "",
+      "bestModifiers": "",
+      "MaxTimescale": "2x",
+      "map": "Honey Valley",
+      "difficulty": "Fallen",
+      "requiredTowers": "Operator, DJ, Tesla, Juggernaut, Shotgunner",
+      "id": "1586118023557943541",
+      "filename": "Santas_Factory.strat",
+      "reactions": 17,
+      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1586118023557943541.strat"
+    },
+    {
       "title": "CheezeMolten3.0(CHECK PINS)",
       "author": "EллioT🏳️‍🌈",
       "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
@@ -63,22 +79,6 @@
       "filename": "Cheeze3.2.strat",
       "reactions": 17,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1574110035628265534.strat"
-    },
-    {
-      "title": "Win&Loss Farming Battlepass (and premium token)",
-      "author": "IIMIN",
-      "desc": "The description is empty. Maybe you can find some information about the strategy in the Discord server.",
-      "income": "",
-      "time": "",
-      "bestModifiers": "",
-      "MaxTimescale": "2x",
-      "map": "Honey Valley",
-      "difficulty": "Fallen",
-      "requiredTowers": "Operator, DJ, Tesla, Juggernaut, Shotgunner",
-      "id": "1586118023557943541",
-      "filename": "Santas_Factory.strat",
-      "reactions": 16,
-      "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1586118023557943541.strat"
     },
     {
       "title": "REWORKED GSOLDIER - LemonSoldier",
@@ -173,7 +173,7 @@
       "requiredTowers": "Farm, Crook Boss, Boomerang, Free Slot1, Free Slot2",
       "id": "1588090374230900766",
       "filename": "Boomerang.strat",
-      "reactions": 4,
+      "reactions": 5,
       "file_url": "https://nnastycode.github.io/ultmacro-strategies/strats/1588090374230900766.strat"
     },
     {
